@@ -1,0 +1,19 @@
+{
+  "name": "korvspad",
+  "version": "0.0.1",
+  "description": "Decision tree to understand feature importance",
+  "main": "index.ts",
+  "scripts": {
+    "test": "vitest"
+  },
+  "author": "Peter Crona",
+  "license": "MIT",
+  "keywords": [
+    "interpretable",
+    "AI",
+    "ML"
+  ],
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
